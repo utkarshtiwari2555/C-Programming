@@ -17,9 +17,3 @@ int main() {
 
     return 0;
 }
-// Enter a character: A                       
-// A is Uppercase letter
-// Enter a character: b
-// b Lowercase letter
-// Enter a character: 5
-// Digit
